@@ -10,9 +10,9 @@ Below are examples of working with the WAF using [wget](https://www.gnu.org/soft
 
 ```bash
 # download entire archive
-wget --recursive --no-parent http://woudc.org/archive/Archive-NewFormat/
+wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/
 # download only Lidar data
-wget --recursive --no-parent http://woudc.org/archive/Archive-NewFormat/Lidar_1.0_1/
+wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/Lidar_1.0_1/
 # download all TotalOzone data from a specific station
-wget --recursive --no-parent http://woudc.org/archive/Archive-NewFormat/OzoneSonde_1.0_1/shp440/
+wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/OzoneSonde_1.0_1/shp440/
 ```
