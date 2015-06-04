@@ -13,4 +13,8 @@ wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Arc
 wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/Lidar_1.0_1/
 # download all OzoneSonde data from a specific station
 wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/OzoneSonde_1.0_1/shp440/
+# mirroring mode
+wget --recursive --no-parent --reject "index.html*" --mirror http://woudc.org/archive/Archive-NewFormat
+# mirroring mode, strip root directory (prevent woudc.org directory creation)
+wget --recursive --no-parent --reject "index.html*" --mirror -nH http://woudc.org/archive/Archive-NewFormat
 ```
