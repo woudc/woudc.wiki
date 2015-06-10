@@ -1,5 +1,11 @@
 # The WOUDC WAF
 
+* [Overview](#overview)
+* [Using wget](#using-wget)
+* [Using HTTrack](#using-httrack)
+
+## Overview
+
 The WOUDC archive is made available via Web Accessible Folder (WAF).  WAF provides a web-based access mechanism to download raw files using your web browser or tools.
 
 The entire archive of contributed data files in Extended CSV format is made available at http://woudc.org/archive for users to browse, download or integrate into their workflows.
@@ -20,7 +26,7 @@ wget --recursive --no-parent --reject "index.html*" --mirror http://woudc.org/ar
 wget --recursive --no-parent --reject "index.html*" --mirror -nH http://woudc.org/archive/Archive-NewFormat
 ```
 
-## Using WinHTTrack
+## Using HTTrack
 
 Below are examples of working with the WAF using [HTTrack](http://www.httrack.com/) on Windows:
 
