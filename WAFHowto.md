@@ -2,6 +2,7 @@
 
 * [Overview](#overview)
 * [Using wget](#using-wget)
+ * [Troubleshooting](#troubleshooting)
 * [Using HTTrack](#using-httrack)
 
 ## Overview
@@ -25,6 +26,10 @@ wget --recursive --no-parent --reject "index.html*" --mirror http://woudc.org/ar
 # mirroring mode, strip root directory (prevent woudc.org directory creation)
 wget --recursive --no-parent --reject "index.html*" --mirror -nH http://woudc.org/archive/Archive-NewFormat
 ```
+
+### Troubleshooting
+
+- **`Connection refused` errors**:  Check with your networking / server administrator as you may be behind a proxy.  Check for `http_proxy` environment variables and set/unset/update
 
 ## Using HTTrack
 
