@@ -16,15 +16,15 @@ Below are examples of working with the WAF using [wget](https://www.gnu.org/soft
 
 ```bash
 # download entire archive
-wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/
+wget --timestamping --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/
 # download only Lidar data
-wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/Lidar_1.0_1/
+wget --timestamping --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/Lidar_1.0_1/
 # download all OzoneSonde data from a specific station
-wget --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/OzoneSonde_1.0_1/shp440/
+wget --timestamping --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/OzoneSonde_1.0_1/shp440/
 # mirroring mode
-wget --recursive --no-parent --reject "index.html*" --mirror http://woudc.org/archive/Archive-NewFormat
+wget --timestamping --recursive --no-parent --reject "index.html*" --mirror http://woudc.org/archive/Archive-NewFormat
 # mirroring mode, strip root directory (prevent woudc.org directory creation)
-wget --recursive --no-parent --reject "index.html*" --mirror -nH http://woudc.org/archive/Archive-NewFormat
+wget --timestamping --recursive --no-parent --reject "index.html*" --mirror -nH http://woudc.org/archive/Archive-NewFormat
 ```
 
 ### Troubleshooting
