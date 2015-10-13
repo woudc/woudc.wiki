@@ -6,7 +6,7 @@ The UV index is measured on a linear scale with higher values indicative of pote
 
 The majority of the sites employ spectral methodology and use Brewer instrument for measuring ultra violet radiation. The number of instruments in the WOUDC used to measure irradiance in each category is as follows:
 
-|Instrument Type|NUmber of Instruments|
+|Instrument Type|Number of Instruments|
 |---|---|
 |Spectral||
 |Brewer|53|
