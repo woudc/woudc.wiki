@@ -18,7 +18,7 @@ The majority of the sites employ spectral methodology and use Brewer instrument 
 |Kipp-Zonen|1|
 |Yankee|1|
 
-Mean noontime UV index values in summer range from 1 in the Arctic to about 12 over the subtropical latitudes. Recently, an extended UV index has been proposed with the most extreme values of 17 or higher.  The index can be as high as 26 over higher elevations in the tropics, and areas with excessive ozone layer depletion. Depending on the instrument, irradiance is scaled appropriately to yield unit less UV index. Quality of the UV index is assessed using a broad criterion. The UV index should not surpass a value of 26. 
+Mean noontime UV index values in summer range from 1 in the Arctic and Antarctica to about 12 over the subtropical latitudes. Recently, an extended UV index has been proposed with the most extreme values of 17 or higher.  The index can be as high as 26 over higher elevations in the tropics, and areas with excessive ozone layer depletion. Depending on the instrument, irradiance is scaled appropriately to yield unit less UV index. Quality of the UV index is assessed using a broad criterion. The UV index should not surpass a value of 26. 
 
 The UV index dataset is structured to include following variables:
 - Stn Name
