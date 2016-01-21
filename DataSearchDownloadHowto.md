@@ -7,10 +7,10 @@ Data may be downloaded as individual files as submitted to WOUDC where each file
 
 **1. Select a Dataset**
 The dataset dropdown menu contains downloadable datasets under the following categories: 
-•	Total Column Ozone
-•	Vertical Ozone Profile
-•	UV Irradiance
-•	Related Data Centres (Data file URLs only)
+* •	Total Column Ozone
+* •	Vertical Ozone Profile
+* •	UV Irradiance
+* •	Related Data Centres (Data file URLs only)
  
 **2. Select a Station**
 Once a dataset is selected, the user can select from a list of associated stations.
@@ -23,23 +23,23 @@ Users can optionally specify time-based or spatial constraints as part of the se
 
 **Observation Period**
 There are two ways to adjust the observation period. The graph below automatically updates based on the selection: 
-•	Slider: there are two sliders that can be adjusted to dynamically change the Observation Period
-•	Manually: start and end dates can be manually entered into the labelled boxes
+* •	Slider: there are two sliders that can be adjusted to dynamically change the Observation Period
+* •	Manually: start and end dates can be manually entered into the labelled boxes
 
 **Station Area Map**
 The map represents the geographic area that will be searched.  This map view can be adjusted as follows: 
-•	Panning: click and drag any part of the map
-•	Zooming: double-click or using the scroll wheel or by clicking the + or . buttons at the top left of the map.  To return to the full map, click the globe icon on the upper left of the map.  (Note: zooming the map changes the search area immediately.  Only stations within the current map view will be included in the search.)
-•	To select an individual station, click the station marker on the map.
+* •	Panning: click and drag any part of the map
+* •	Zooming: double-click or using the scroll wheel or by clicking the + or . buttons at the top left of the map.  To return to the full map, click the globe icon on the upper left of the map.  (Note: zooming the map changes the search area immediately.  Only stations within the current map view will be included in the search.)
+* •	To select an individual station, click the station marker on the map.
 
 **5. Data Distribution**
 The graph below the map shows a plot of the total number of observations and the total number of files, limited by the selected observation period and geographic area on the map.  The graph changes immediately with changes to the Observation period, Station or Instrument selections.
 
 **6. Search Results**
 After selecting a Dataset and Observation period, clicking the search button will bring up a search results list of datasets. This list can be interacted with in various ways:
-•	Show more entries: click on the Show Entries dropdown to change the amount of entries displayed on each page. Additionally, you can cycle through the pages using the arrows or numbers at the bottom
-•	Individual raw data files:  Each line of the Search Results corresponds to a data file submitted to WOUDC.   To download any of these files, click on the link in the Observation Date (UTC) column.  You will receive an ExtendedCSV format file exactly as received by WOUDC from the submitter. 
-•	Download other formats: to download selected data, click the Download. button at the bottom of the page. After choosing a file format, click on the Download records link to begin downloading
+* •	Show more entries: click on the Show Entries dropdown to change the amount of entries displayed on each page. Additionally, you can cycle through the pages using the arrows or numbers at the bottom
+* •	Individual raw data files:  Each line of the Search Results corresponds to a data file submitted to WOUDC.   To download any of these files, click on the link in the Observation Date (UTC) column.  You will receive an ExtendedCSV format file exactly as received by WOUDC from the submitter. 
+* •	Download other formats: to download selected data, click the Download. button at the bottom of the page. After choosing a file format, click on the Download records link to begin downloading
 Note (2): Search results of over 10000 records will be delivered via multiple downloads of 10000 records per download. 
 
 **7. Download Formats**
@@ -48,33 +48,35 @@ When clicking the Download button, Search results are available in a number of f
 Combined observation data
 •	Download from database - CSV: Standard Comma Separated Values file. (This is a text file with commas (,) between fields, that is directly readable by spreadsheet applications and other software systems.)  This format combines profile, observation summaries and associated metadata of all the Search results from the WOUDC database. The following table provides an outline of the contents of the CSV, by Dataset type:
 
-Dataset	Download from database                 CSV contents
+* Dataset       Download from database                 CSV contents
 
-TotalOzone - monthly observations	       Observation
+* TotalOzone - monthly observations	               Observation
 
-TotalOzone - daily observations	               Observation Summary
+* TotalOzone - daily observations	               Observation Summary
 
-Lidar	                                       Profile Summary
+* Lidar	                                               Profile Summary
 
-OzoneSonde	                               Profile Summary 
-           A header row and one row for each line of results from the       Search Results window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the profile data itself.  The embedded CSV of profile data is similar to the submitted profile format and begins with the list of profile elements: “Pressure,O3PartialPressure,Temperature,WindSpeed,WindDirection” etc., followed by the data values, one row per measurement from the sonde.
+* OzoneSonde	                                       Profile Summary 
+*            A header row and one row for each line of results from the       Search Results window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the profile data itself.  The embedded CSV of profile data is similar to the submitted profile format and begins with the list of profile elements: “Pressure,O3PartialPressure,Temperature,WindSpeed,WindDirection” etc., followed by the data values, one row per measurement from the sonde.
 
-UmkehrN14 (Level 1.0)	                       Observation
-UmkehrN14 (Level 2.0)	                       Observation
-Broadband	                               NA
-Multiband	                               NA
-Spectral	                               Profile Summary
-NDACC	                                       NA
+* UmkehrN14 (Level 1.0)	                       Observation
+* UmkehrN14 (Level 2.0)	                       Observation
+* Broadband	                               NA
+* Multiband	                               NA
+* Spectral	                               Profile Summary
+* NDACC	                                       NA
 
 Packaged Individual observation files
-•	Packaged Extended CSV files in XML wrapper: This is a standard CSV format file with the addition of comments and tags to specify metadata such as station name and location, and different tables within the file.  The data files included are the standard file type for submissions of data to WOUDC (as in 6. above,) but this format combines all of the Search results together and packages them in XML and .zip formats to produce a single file for download.   (While data can be extracted manually from the downloaded file, various XML tools exist to process XML data programmatically.)
-•	Data file URLs: a CSV file containing URL references to each of the selected files. This file format does not contain the data itself, but instead contains a list (URL references) of Extended CSV files which contain the actual data.
+* •	Packaged Extended CSV files in XML wrapper: This is a standard CSV format file with the addition of comments and tags to specify metadata such as station name and location, and different tables within the file.  The data files included are the standard file type for submissions of data to WOUDC (as in 6. above,) but this format combines all of the Search results together and packages them in XML and .zip formats to produce a single file for download.   (While data can be extracted manually from the downloaded file, various XML tools exist to process XML data programmatically.)
+* •	Data file URLs: a CSV file containing URL references to each of the selected files. This file format does not contain the data itself, but instead contains a list (URL references) of Extended CSV files which contain the actual data.
+
 Geospatial Formats
-•	ESRI Shapefile
-•	GeoJSON
-•	GML2/GML3
-•	KML
-•	MapInfo File
+* •	ESRI Shapefile
+* •	GeoJSON
+* •	GML2/GML3
+* •	KML
+* •	MapInfo File
+
 
 **Web Accessible Folder (WAF)**
 The entire archive of contributed data files in Extended CSV format is made available at http://woudc.org/archive/ for users to browse, download or integrate into their workflows.
