@@ -53,8 +53,7 @@ Combined observation data
 * TotalOzone - daily observations - Observation Summary
 * Lidar - Profile Summary
 * OzoneSonde - Profile Summary
-
-(The OzoneSonde profile summary contains a header row and one row for each line of results from the Search Results window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the profile data itself.  The embedded CSV of profile data is similar to the submitted profile format and begins with the list of profile elements: “Pressure,O3PartialPressure,Temperature,WindSpeed,WindDirection” etc., followed by the data values, one row per measurement from the sonde.)
+(The OzoneSonde profile summary contains a header row and one row for each line of results from the Search Results  window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the profile data itself.  The embedded CSV of profile data is similar to the submitted profile format and begins with the list of profile elements: Pressure, O3PartialPressure, Temperature, WindSpeed, WindDirection etc., followed by the data values, one row per measurement from the sonde.)
 
 * UmkehrN14 (Level 1.0) - Observation
 * UmkehrN14 (Level 2.0) - Observation
