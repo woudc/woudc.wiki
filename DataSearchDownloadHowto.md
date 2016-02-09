@@ -72,58 +72,5 @@ Geospatial Formats
 * 	MapInfo File
 
 
-**Web Accessible Folder (WAF)**
-The entire archive of contributed data files in Extended CSV format is made available at http://woudc.org/archive/ for users to browse, download or integrate into their workflows.
-
-**File Transfer Protocol (FTP)**
-The archive is also currently available at ftp://ftp.tor.ec.gc.ca/pub/woudc/ for legacy purposes2.
-Note (3): The WAF will replace the FTP access which is scheduled to be decommissioned by December 2015. The WAF howto provides examples on how to transition to the WAF.
-
-**Web Services**
-In addition to traditional data access mechanisms, WOUDC has made the archive available using geospatial web services adhering to publically available international standards. Web services are systems designed to support machine to machine interaction over a network, and are typically utilized in a client/server computing environment made available through programmatic access, associated tools and applications.
-The WOUDC web services adhere to open standards ratified by the Open Geospatial Consortium (OGC), and the International Organization for Standardization (ISO) which enable interoperability and thus make data easy to discover, access, visualize and integrate. OGC and ISO standards play an important role in World Meteorological Organization interoperability as part of the WMO Information System and are supported by numerous off the shelf open source or commercial tools.
-The following OGC web services are made available for standards-based, dynamic data access:
-•	1. Catalogue Service for the Web (CSW)
-•	2. Web Map Service (WMS)
-•	3. Web Feature Service (WFS)
-
-1. Catalogue Service for the Web (CSW)
-The OGC Catalogue Service provides a common interface to discover, browse and query discovery metadata (data about data). The WOUDC CSW provides a yellow pages catalogue of all WOUDC data available in the archive. Metadata records are formatted using the ISO 19115/19139 geospatial metadata standards.
-WOUDC OGC CSW
-WOUDC provides OGC CSW (version 2.0.2) at the following endpoint:
-http://geo.woudc.org/csw?service=CSW&version=2.0.2&request=GetCapabilities
-
-2. Web Map Service (WMS)
-The OGC Web Map Service provides a common interface to visualize geospatial data layers. Typical use of WMS includes simple visualization in web or desktop GIS applications via web friendly image formats such as PNG or JPEG.
-WOUDC OGC WMS
-WOUDC provides OGC WMS (versions 1.1.1 - 1.3.0) at the following endpoint:
-http://geo.woudc.org/ows?service=WMS&version=1.3.0&request=GetCapabilities
-
-3. Web Feature Service (WFS)
-The OGC Web Feature Service provides a common interface to access geospatial data. Typical use of WFS includes custom query / raw access to geospatial features. The WOUDC WFS provides archive data in numerous formats, including Extended CSV, KML, CSV, GML, ESRI Shapefile, MapInfo, and GeoJSON.
-The WFS has a server side limit of a maximum of 200000 features to ensure quality of service and availability.
-WOUDC OGC WFS
-WOUDC provides OGC WFS (versions 1.0.0 - 1.1.0) at the following endpoint:
-http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetCapabilities
-Definitions Service
-Web Services are modelled and managed using a data taxonomy. An RDF-based definitions service exists to describe WOUDC's data taxonomy and relationships.
-WOUDC Definitions Service
-WOUDC provides RDF/SKOS at the following endpoint:
-http://geo.woudc.org/def
-ISO Codelist Catalogue
-Codelists are managed using the ISO 19115 standard. An ISO 19115 codelist catalogue exists to describe various WOUDC's domain objects for use in metadata.
-WOUDC Codelist Catalogue
-WOUDC provides the ISO Codelist Catalogue at the following endpoint:
-http://geo.woudc.org/codelists.xml
-
-Examples
-
-The following GitHub examples provide high level access and workflow examples of integrating WOUDC Web Services:
-•	pywoudc: High level package providing Pythonic access to WMO WOUDC data services
-•	notebooks: A collection of data centre workflows implemented as IPython notebooks 
-
-
-
-
 
 
