@@ -10,13 +10,13 @@ TODO
 
 ## Validation Services
 
-WOUDC Validation Services provide real-time format checking as well as quality assessment for potential data submissions.  Validation services do not ingest data into WOUDC; rather, they are agile tools which expose the functionality of WOUDC data processing to support contributors running realtime checks on their data before submitting to WOUDC as a means to improve data quality over time.
+WOUDC Validation Services provide real-time format checking as well as quality assessment for potential data submissions.  Validation services do not ingest data into WOUDC; rather, they are agile and lightweight tools which expose the functionality of WOUDC data processing to support contributors running realtime checks on their data before submitting to WOUDC as a means to improve data quality over time.
 
 Validation Services are realized via the WOUDC Web Processing Service, which provides support for OGC:WPS 1.0.0.  To interact with a WPS, you must submit an XML file as the HTTP request as part of the request/response workflow.  The following validation services exist:
 
 ### Process Discovery
 
-To discover WOUDC's process offerings, invoke <http://geo.woudc.org/wps?service=WPS&version=1.0.0&request=GetCapabilities>.  Each `wps:Process` element represents an advertised process available for use.
+To discover WOUDC's process offerings, invoke <http://geo.woudc.org/wps?service=WPS&version=1.0.0&request=GetCapabilities>.  Each `//wps:Process` element represents an advertised process available for use.
 
 ### Process Execution
 
