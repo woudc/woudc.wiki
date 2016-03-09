@@ -1,5 +1,7 @@
 # Welcome to the WOUDC wiki!
 
+[Data Search / Download Howto](DataSearchDownloadHowto)
+
 [Working with WOUDC Web Services](WebServicesHowto)
 
 [Processing Extended CSV XML Downloads](ProcessingExtendedCSVXMLDownloads)
