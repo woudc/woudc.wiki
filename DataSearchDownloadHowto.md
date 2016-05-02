@@ -46,14 +46,19 @@ Note (2): Search results of over 10000 records will be delivered via multiple do
 When clicking the Download button, Search results are available in a number of formats produced by WOUDC from submitted data.  Unlike clicking on a single Observation date of the Search results to download a single file, using the Download button combines all of the data in the Search results window into one download.  (Very lengthy Search results may be compressed into several .zip format files to maintain performance.)  The available formats include several ASCII and geospatial formats: 
 
 Combined observation data
-	Download from database - CSV: Standard Comma Separated Values file. (This is a text file with commas (,) between fields, that is directly readable by spreadsheet applications and other software systems.)  This format combines profile, observation summaries and associated metadata of all the Search results from the WOUDC database. The following list shows the CSV content by dataset type:
+	Download from database - CSV: Standard Comma Separated Values file. (This is a text file with commas (,) between fields, that is directly readable by spreadsheet applications and other software systems.)  This format combines profile, observation summaries and associated metadata of all the Search results from the WOUDC database. The following list shows the CSV content by dataset type, in each case data matching the search criteria (Station name, geographic area etc.) is combined into one file (results.csv) for download:
 
-* TotalOzone - monthly observations - Observation
-* TotalOzone - daily observations - Observation Summary
-* Lidar - Profile Summary
-* OzoneSonde - Profile Summary
+* TotalOzone - monthly observations - Daily observation records in monthly files. (Each file contains one month of daily observations.)
+
+* TotalOzone - daily observations - Observation Summary - Hourly observation records in daily files. (Each file contains one day of hourly observations.)
+
+* Lidar - Profile Summary - a list of all ozone summary records in chronological order.
+
+* OzoneSonde - Profile Summary - a file of concatendated ozone sonde flights. 
+
 The OzoneSonde profile summary contains a header row and one row for each line of results from the Search Results  window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the profile data itself.  The embedded CSV of profile data is similar to the submitted profile format and begins with the list of profile elements: Pressure, O3PartialPressure, Temperature, WindSpeed, WindDirection etc., followed by the data values, one row per measurement from the sonde.
-* UmkehrN14 (Level 1.0) - Observation
+
+* UmkehrN14 (Level 1.0) - Observations - a list of umkehr 1.0 data files in chronological order.
 * UmkehrN14 (Level 2.0) - Observation
 * Broadband - NA
 * Multiband - NA
