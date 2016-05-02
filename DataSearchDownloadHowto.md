@@ -59,11 +59,11 @@ Combined observation data
 The OzoneSonde profile summary contains a header row and one row for each line of results from the Search Results  window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the profile data itself.  The embedded CSV of profile data is similar to the submitted profile format and begins with the list of profile elements: Pressure, O3PartialPressure, Temperature, WindSpeed, WindDirection etc., followed by the data values, one row per measurement from the sonde.
 
 * UmkehrN14 (Level 1.0) - Observations - a list of umkehr 1.0 data files in chronological order.
-* UmkehrN14 (Level 2.0) - Observation
-* Broadband - NA
-* Multiband - NA
-* Spectral - Profile Summary
-* NDACC - NA
+* UmkehrN14 (Level 2.0) - Observation - a list of umkehr 2.0 data files in chronological order.
+* Broadband - (this download type is not applicable to this data type.)
+* Multiband - (this download type is not applicable to this data type.)
+* Spectral - Profile Summary - a list of spectral data files in chronological order.
+* NDACC - (this download type is not applicable to this data type.)
 
 Packaged Individual observation files
 * 	Packaged Extended CSV files in XML wrapper: This is a standard CSV format file with the addition of comments and tags to specify metadata such as station name and location, and different tables within the file.  The data files included are the standard file type for submissions of data to WOUDC (as in 6. above,) but this format combines all of the Search results together and packages them in XML and .zip formats to produce a single file for download.   (While data can be extracted manually from the downloaded file, various XML tools exist to process XML data programmatically.)
