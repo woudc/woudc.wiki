@@ -10,7 +10,7 @@ The dataset dropdown menu contains downloadable datasets under the following cat
 * 	Total Column Ozone
 * 	Vertical Ozone Profile
 * 	UV Irradiance
-* 	Related Data Centres (Data file URLs only)
+* 	Related Data Centres (Data file URLs only) 
  
 **2. Select a Station**
 Once a dataset is selected, the user can select from a list of associated stations.
