@@ -36,7 +36,7 @@ The map represents the geographic area that will be searched.  This map view can
 The graph below the map shows a plot of the total number of observations and the total number of files, limited by the selected observation period and geographic area on the map.  The graph changes immediately with changes to the Observation period, Station or Instrument selections.
 
 **6. Search Results**
-After selecting a Dataset and Observation period, clicking the search button will bring up a search results list of datasets. This list can be interacted with in various ways:
+After selecting a Dataset and Observation period, clicking the search button will bring up a search results list of datasets. (The results list is only updated when the Search button is clicked.) This list can be interacted with in various ways:
 * 	Show more entries: click on the Show Entries dropdown to change the amount of entries displayed on each page. Additionally, you can cycle through the pages using the arrows or numbers at the bottom
 * 	Individual raw data files:  Each line of the Search Results corresponds to a data file submitted to WOUDC.   To download any of these files, click on the link in the Observation Date (UTC) column.  You will receive an ExtendedCSV format file exactly as received by WOUDC from the submitter. 
 * 	Download other formats: to download selected data, click the Download. button at the bottom of the page. After choosing a file format, click on the Download records link to begin downloading
