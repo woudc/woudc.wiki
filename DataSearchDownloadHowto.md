@@ -69,12 +69,12 @@ Packaged Individual observation files
 * 	Packaged Extended CSV files in XML wrapper: This is a standard CSV format file with the addition of comments and tags to specify metadata such as station name and location, and different tables within the file.  The data files included are the standard file type for submissions of data to WOUDC (as in 6. above,) but this format combines all of the Search results together and packages them in XML and .zip formats to produce a single file for download.   (While data can be extracted manually from the downloaded file, various XML tools exist to process XML data programmatically. [XML Processing Example](https://github.com/woudc/woudc/wiki/ProcessingExtendedCSVXMLDownloads) https://github.com/woudc/woudc/wiki/ProcessingExtendedCSVXMLDownloads )
 * 	Data file URLs: a CSV file containing URL references to each of the selected files. This file format does not contain the data itself, but instead contains a list (URL references) of Extended CSV files which contain the actual data.
 
-Geospatial Formats
-* 	ESRI Shapefile
-* 	GeoJSON
-* 	GML2/GML3
-* 	KML
-* 	MapInfo File
+<a name="geospatial-formats">Geospatial Formats</a>
+* 	[ESRI Shapefile](http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf)
+* 	[GeoJSON](http://geojson.org)
+* 	[GML2/GML3](http://www.opengeospatial.org/standards/gml)
+*  	[KML](http://www.opengeospatial.org/standards/kml)
+* 	[MapInfo File](http://resource.mapinfo.com/static/files/document/1074660800077/interchange_file.pdf)
 
 
 
