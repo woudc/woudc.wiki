@@ -71,12 +71,13 @@ The OzoneSonde profile summary contains a header row and one row for each line o
 * 	Data file URLs: a CSV file containing URL references to each of the selected files. This file format does not contain the data itself, but instead contains a list (URL references) of Extended CSV files which contain the actual data.
 
 <a name="geospatial-formats">Geospatial Formats</a>
+<a name="geospatial-esri"></a>
 * 	[ESRI Shapefile](http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf)
+<a name="geospatial-geojson"></a>
 * 	[GeoJSON](http://geojson.org)
+<a name="geospatial-gml23"></a>
 * 	[GML2/GML3](http://www.opengeospatial.org/standards/gml)
+<a name="geospatial-kml"></a>
 *  	[KML](http://www.opengeospatial.org/standards/kml)
+<a name="geospatial-mapinfo"></a>
 * 	[MapInfo File](http://resource.mapinfo.com/static/files/document/1074660800077/interchange_file.pdf)
-
-
-
-
