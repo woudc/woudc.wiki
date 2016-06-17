@@ -45,7 +45,7 @@ Note (2): Search results of over 10000 records will be delivered via multiple do
 **7. Download Formats**
 When clicking the Download button, Search results are available in a number of formats produced by WOUDC from submitted data.  Unlike clicking on a single Observation date of the Search results to download a single file, using the Download button combines all of the data in the Search results window into one download.  (Very lengthy Search results may be compressed into several .zip format files to maintain performance.)  The available formats include several ASCII and geospatial formats: 
 
-Combined observation data
+<a name="combined-data-format">Combined observation data</a>
 	Download from database - CSV: Standard Comma Separated Values file. (This is a text file with commas (,) between fields, that is directly readable by spreadsheet applications and other software systems.)  This format combines profile, observation summaries and associated metadata of all the Search results from the WOUDC database.  When using Microsoft Excel (tm) to open some WOUDC CSV files (such as sonde data), we recommend turning off the "Wrap Text" option.) The following list shows the CSV content by dataset type, in each case data matching the search criteria (Station name, geographic area etc.) is combined into one file (results.csv) for download:
 
 * TotalOzone - monthly observations - Daily observation records in monthly files. (Each file contains one month of daily observations.)
@@ -65,8 +65,9 @@ The OzoneSonde profile summary contains a header row and one row for each line o
 * Spectral - Profile Summary - a list of spectral data files in chronological order.
 * NDACC - (this download type is not applicable to this data type.)
 
-Packaged Individual observation files
-* 	Packaged Extended CSV files in XML wrapper: This is a standard CSV format file with the addition of comments and tags to specify metadata such as station name and location, and different tables within the file.  The data files included are the standard file type for submissions of data to WOUDC (as in 6. above,) but this format combines all of the Search results together and packages them in XML and .zip formats to produce a single file for download.   (While data can be extracted manually from the downloaded file, various XML tools exist to process XML data programmatically. [XML Processing Example](https://github.com/woudc/woudc/wiki/ProcessingExtendedCSVXMLDownloads) https://github.com/woudc/woudc/wiki/ProcessingExtendedCSVXMLDownloads )
+<a name="packaged-file-format">Packaged Individual observation files</a>
+* 	Packaged Extended CSV files in XML wrapper: This is a standard CSV format file with the addition of comments and tags to specify metadata such as station name and location, and different tables within the file.  The data files included are the standard file type for submissions of data to WOUDC (as in 6. above,) but this format combines all of the Search results together and packages them in XML and .zip formats to produce a single file for download.   (While data can be extracted manually from the downloaded file, various XML tools exist to process XML data programmatically. [XML Processing Example](https://github.com/woudc/woudc
+/wiki/ProcessingExtendedCSVXMLDownloads) https://github.com/woudc/woudc/wiki/ProcessingExtendedCSVXMLDownloads )
 * 	Data file URLs: a CSV file containing URL references to each of the selected files. This file format does not contain the data itself, but instead contains a list (URL references) of Extended CSV files which contain the actual data.
 
 <a name="geospatial-formats">Geospatial Formats</a>
