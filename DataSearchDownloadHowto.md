@@ -56,11 +56,17 @@ When clicking the Download button, Search results are available in a number of f
 
 * OzoneSonde - Profile Summary - a file of concatendated ozone sonde flights. 
 The OzoneSonde profile summary contains a header row and one row for each line of results from the Search Results  window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the profile data itself.  The embedded CSV of profile data is similar to the submitted profile format and begins with the list of profile elements: Pressure, O3PartialPressure, Temperature, WindSpeed, WindDirection etc., followed by the data values, one row per measurement from the sonde.
+
 * UmkehrN14 (Level 1.0) - Observations - a list of umkehr 1.0 data files in chronological order. The summary contains a header row and one row for each line of results from the Search Results  window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the UmkehrN14 (N14_VALUES), elements ‘Date,H,W,WLCode,ObsCode,ColumnO3,N_600,N_650,N_700,N_740…’ etc.
+
 * UmkehrN14 (Level 2.0) - Observations - a list of umkehr 2.0 data files in chronological order. The summary contains a header row and one row for each line of results from the Search Results  window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the UmkehrN142 (C_PROFILE) values, elements ‘Date,H,L,ColumnO3Obs,ColumnO3Retr,Layer10,Layer9,Layer8,…’ etc.
+
 * Broadband - (this download type is not applicable to this data type.)
+
 * Multiband - (this download type is not applicable to this data type.)
+
 * Spectral - Profile Summary - a list of spectral data files in chronological order.
+
 * NDACC - (this download type is not applicable to this data type.)
 
 <a name="packaged-file-format">Packaged Individual observation files</a>
