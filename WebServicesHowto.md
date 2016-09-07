@@ -70,3 +70,38 @@ Notes:
  - `wget http://geo.woudc.org/wps --post-file=/path/to/request.xml`
 - the response is an XML document with the results of the Process
 - TODO: describe outputs on WOUDC website
+
+# Web Services Use Cases
+## Filter Stations and Visualize on http://geojson.io
+### Overview
+Use WOUDC Web Services to download a station list in GeoJSON format using temporal filters and load the result in http://geojson.io.  This will allow a user to visualize stations reporting within a specified timeframe on a map.
+### Example URLs
+
+`http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>YYYY-MM-DD HH:MM:SS</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>YYYY-MM-DD HH:MM:SS</Literal></PropertyIsLessThanOrEqualTo></And></Filter>`
+
+..where 'YYYY-MM-DD HH:MM:SS' are the "date from" and "date to" respectively.  You can also download CSV, KML, or GIS formats using WOUDC Web Services.
+
+Example querying for stations reporting between 2000 and 2011 in various formats:
+
+GML (XML) `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&`
+
+CSV: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=CSV`
+
+GeoJSON: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=GeoJSON`
+
+KML: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=KML`
+
+
+### Steps:
+
+1. determine a start date and end date to support a temporal filter (format: YYYY-MM-DD HH:MM:SS)
+1. run a WFS query with a temporal filter: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>$DATE_FROM</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>$DATE_TO</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=GeoJSON`
+1. download the result (`result.json`) as a file on your desktop
+1. open a web browser and visit http://geojson.io
+1. using the `File/Open` menu, navigate to the downloaded file
+1. click on a given point to see the associated properties
+1. click on the `Table` link (top right) to visualize the station data in a tabular display
+
+### Expected Result:
+WFS based station query can be visualized using online web applications.
+
