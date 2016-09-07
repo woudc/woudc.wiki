@@ -94,7 +94,7 @@ KML: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&type
 
 ### Steps:
 
-1. determine a start date and end date to support a temporal filter (format: YYYY-MM-DD HH:MM:SS)
+1. determine a start date and end date to support a temporal filter (format `YYYY-MM-DD HH:MM:SS`)
 1. run a WFS query with a temporal filter: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>$DATE_FROM</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>$DATE_TO</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=GeoJSON`
 1. download the result (`result.json`) as a file on your desktop
 1. open a web browser and visit http://geojson.io
