@@ -17,6 +17,7 @@ The data centre is operated by the Meteorological Service of Canada, a branch of
    <ul>
      <li><a href="https://github.com/woudc">WOUDC Public Software</a></li>
      <li><a href="http://www.o3soft.eu">Software for Ozone Spectrophotometers</a></li>
+     <li><a href="http://rbcce.aemet.es/dokuwiki/doku.php?id=devel:brewerpythonmodule">Brewer Python Library</a></li>
    </ul>
   </td>
   <td>
