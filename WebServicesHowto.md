@@ -40,13 +40,18 @@ wget http://geo.woudc.org/wps --post-file=/path/to/request.xml
 ```
 ## Transformation Services
 
-WOUDC Transformation Services provide real-time format conversion for non-standard Extended CSV formats submitted to the data centre.  Transformation services allow the contributor to convert their data on demand to Extended CSV for submission to WOUDC in an agile and lightweight fashion.
+WOUDC Transformation Services provide real-time format conversion for non-standard Extended CSV formats submitted to the data centre.  Transformation services allow the contributor to convert their data on demand to Extended CSV for submission to WOUDC in an agile and lightweight fashion.  The following Transformation services exist:
+
+- `nsd2extcsv`: convert a non-standard submission (SHADOZ, NASA-AMES, NASA-AMES-2160, BAS) to ExtendedCSV format
 
 ## Validation Services
 
 WOUDC Validation Services provide real-time format checking as well as quality assessment for potential data submissions.  Validation services do not ingest data into WOUDC; rather, they are agile and lightweight tools which expose the functionality of WOUDC data processing to support contributors running real-time checks on their data before submitting to WOUDC as a means to improve data quality over time.
 
 Validation Services are realized via the WOUDC Web Processing Service, which provides support for OGC:WPS 1.0.0.  To interact with a WPS, you must submit an XML file as the HTTP request as part of the request/response workflow.  The following validation services exist:
+
+- `data-extcsv`: format checker for Extended CSV format
+- `data-qa`: executes [Quality assessment](QAGuideDraft) against an Extended CSV file
 
 Let's try running the ExtendedCSV format checkout Process.
 
