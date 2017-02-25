@@ -57,7 +57,7 @@ http://schemas.opengis.net/wps/1.0.0/wpsExecute_request.xsd">
 		<wps:Input>
 			<ows:Identifier>format</ows:Identifier>
 			<wps:Data>
-				<wps:ComplexData>SHADOZ</wps:ComplexData>
+				<wps:LiteralData>SHADOZ</wps:LiteralData>
 			</wps:Data>
 		</wps:Input>
 		<wps:Input>
