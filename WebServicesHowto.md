@@ -44,6 +44,40 @@ WOUDC Transformation Services provide real-time format conversion for non-standa
 
 - `nsd2extcsv`: convert a non-standard submission (SHADOZ, NASA-AMES, NASA-AMES-2160, BAS) to ExtendedCSV format
 
+Let's try running the `nsd2extcsv` Process against some SHADOZ data:
+
+Sample XML request:
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<wps:Execute service="WPS" version="1.0.0" xmlns:wps="http://www.opengis.net/wps/1.0.0" xmlns:ows="http://www.opengis.net/ows/1.1" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.opengis.net/wps/1.0.0
+http://schemas.opengis.net/wps/1.0.0/wpsExecute_request.xsd">
+	<ows:Identifier>nsd2extcsv</ows:Identifier>
+	<wps:DataInputs>
+		<wps:Input>
+			<ows:Identifier>format</ows:Identifier>
+			<wps:Data>
+				<wps:ComplexData>SHADOZ</wps:ComplexData>
+			</wps:Data>
+		</wps:Input>
+		<wps:Input>
+			<ows:Identifier>data</ows:Identifier>
+			<wps:Data>
+				<wps:ComplexData>$RAW_SHADOZ</wps:ComplexData>
+			</wps:Data>
+		</wps:Input>
+	</wps:DataInputs>
+</wps:Execute>
+```
+
+Notes:
+- Save the following file to disk as `foo.xml`
+- replace `$RAW_SHADOZ` with an actual SHADOZ file (open Extended CSV file in a text editor, select all, copy/paste)
+- run the command as per one of the HTTP POST/XML examples, e.g.
+ - `wget http://geo.woudc.org/wps --post-file=/path/to/request.xml`
+- the response is an XML document with the results of the Process, in this case the SHADOZ data converted to Extended CSV
+- TODO: describe outputs on WOUDC website
+
 ## Validation Services
 
 WOUDC Validation Services provide real-time format checking as well as quality assessment for potential data submissions.  Validation services do not ingest data into WOUDC; rather, they are agile and lightweight tools which expose the functionality of WOUDC data processing to support contributors running real-time checks on their data before submitting to WOUDC as a means to improve data quality over time.
