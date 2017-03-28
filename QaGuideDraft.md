@@ -4,31 +4,31 @@
 # NOTE: this wiki page is a draft and not authoritative or normative.  Authoritative / normative WOUDC documentation can be found on http://woudc.org/
 
 ### Table of Contents ###
-[1   Introduction](#1-introduction)
+[1   Introduction](#1---introduction)
 
-[2   Acronyms](#2-acronyms)
+[2   Acronyms](#2---acronyms)
 
-[3    Quality Assessment Test Categories](#3-qualty-assessment-test-categories)
+[3    Quality Assessment Test Categories](#3---qualty-assessment-test-categories)
 
-[4   Quality Assessment Test Organization](#4-quality-assessment-test-organization)
+[4   Quality Assessment Test Organization](#4---quality-assessment-test-organization)
 
-[5   Flagging Scheme](#5-flagging-scheme)
+[5   Flagging Scheme](#5---flagging-scheme)
 
-[6   Quality Assessment Test](#6-quality-assessment-test)
-  *  [6.1   Ozonesonde](#61-ozonesonde)
-    *  [6.1.1   Pump flow rate](#611-pump-flow-rate)
-    *  [6.1.2   Response time](#612-response-time)
-    *  [6.1.3   Pump temperature](#613-pump-temperature)
-    *  [6.1.4   Background current](#614-background-current)
-    *  [6.1.5   Pump motor current (mA)](#615-pump-motor-current-ma)
-    *  [6.1.6   Correction factor](#616-correction-factor)
-    *  [6.1.7   Integrated ozone](#617-integrated-ozone)
-    *  [6.1.8   Sonde total ozone](#618-sonde-total-ozone)
-    *  [6.1.9   Ozone partial pressure profile](#619-ozone-partial-pressure-profile)
-  *  [6.2   TotalOzone](#62-totalozone)
-    *  [6.2.1   Total column ozone](#621-total-column-ozone)
-  *  [6.3   Spectral](#63-spectral)
-    *  [6.3.1   Spectral Irradiance Native Flag](#622-irradiance)
+[6   Quality Assessment Test](#6---quality-assessment-test)
+  *  [6.1   Ozonesonde](#61---ozonesonde)
+    *  [6.1.1   Pump flow rate](#611---pump-flow-rate)
+    *  [6.1.2   Response time](#612---response-time)
+    *  [6.1.3   Pump temperature](#613---pump-temperature)
+    *  [6.1.4   Background current](#614---background-current)
+    *  [6.1.5   Pump motor current (mA)](#615---pump-motor-current-ma)
+    *  [6.1.6   Correction factor](#616---correction-factor)
+    *  [6.1.7   Integrated ozone](#617---integrated-ozone)
+    *  [6.1.8   Sonde total ozone](#618---sonde-total-ozone)
+    *  [6.1.9   Ozone partial pressure profile](#619---ozone-partial-pressure-profile)
+  *  [6.2   TotalOzone](#62---totalozone)
+    *  [6.2.1   Total column ozone](#621---total-column-ozone)
+  *  [6.3   Spectral](#63---spectral)
+    *  [6.3.1   Spectral Irradiance Native Flag](#622---irradiance)
 
 ### 1   Introduction ###
 Quality assessment (Qa) of ozone and ultra violet radiation observations is a crucial component of data processing and management in WOUDC. It benefits both the data provider and user:
