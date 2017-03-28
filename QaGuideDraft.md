@@ -27,7 +27,8 @@
     *  [6.1.9   Ozone partial pressure profile](#619-ozone-partial-pressure-profile)
   *  [6.2   TotalOzone](#62-totalozone)
     *  [6.2.1   Total column ozone](#621-total-column-ozone)
-
+  *  [6.3   Spectral](#63-spectral)
+    *  [6.3.1   Spectral Irradiance Native Flag](#622-irradiance)
 
 ### 1   Introduction ###
 Quality assessment (Qa) of ozone and ultra violet radiation observations is a crucial component of data processing and management in WOUDC. It benefits both the data provider and user:
@@ -232,4 +233,13 @@ If the last ozone partial pressure of the sonde data is below 20 hPa, atmospheri
 **Range check:**
 
 100≤O<sub>T</sub>≥700 DU
-In exceptional circumstances, O<sub>T</sub> may show readings below 100 DU over the Antarctic stations in the southern hemisphere spring. These cases may be indicative of conditions that correspond to severely depleted total ozone, and needs close scrutiny. Where permissible, these readings should be verified against ozonesondes. 
+In exceptional circumstances, O<sub>T</sub> may show readings below 100 DU over the Antarctic stations in the southern hemisphere spring. These cases may be indicative of conditions that correspond to severely depleted total ozone, and needs close scrutiny. Where permissible, these readings should be verified against ozonesondes.
+
+#### 6.3   Spectral ####
+
+##### 6.3.1   Spectral Irradiance Native Flag #####
+(#GLOBAL_SUMMARY, Flag)
+
+**Range check:**
+0 <= GLOBAL_SUMMARY.Flag <= 100 (Acceptable) 
+Apply a higher level summary to the incoming/native quality assessment flag found in each GLOBAL_SUMMARY table. This check will immediately identify if the Spectral file is valid or not, as well as identify the offending GLOBAL_SUMMARY tables in the file. 
