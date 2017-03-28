@@ -242,4 +242,5 @@ In exceptional circumstances, O<sub>T</sub> may show readings below 100 DU over 
 
 **Range check:**
 0 <= GLOBAL_SUMMARY.Flag <= 100 (Acceptable) 
+
 Apply a higher level summary to the incoming/native quality assessment flag found in each GLOBAL_SUMMARY table. This check will immediately identify if the Spectral file is valid or not, as well as identify the offending GLOBAL_SUMMARY tables in the file. 
