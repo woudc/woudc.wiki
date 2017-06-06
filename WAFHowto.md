@@ -1,6 +1,7 @@
 # The WOUDC WAF
 
 * [Overview](#overview)
+* [Data Policy](#data-policy)
 * [Using wget](#using-wget)
  * [Troubleshooting](#troubleshooting)
 * [Using HTTrack](#using-httrack)
