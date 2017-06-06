@@ -11,6 +11,10 @@ The WOUDC archive is made available via Web Accessible Folder (WAF).  WAF provid
 
 The entire archive of contributed data files in Extended CSV format is made available at http://woudc.org/archive for users to browse, download or integrate into their workflows.
 
+## Data Policy
+
+All data and metadata are subject to the [WOUDC data policy](http://woudc.org/about/data-policy.php).
+
 ## Using wget
 Below are examples of working with the WAF using [wget](https://www.gnu.org/software/wget/):
 
