@@ -116,6 +116,20 @@ Notes:
 - TODO: describe outputs on WOUDC website
 
 # Web Services Use Cases
+## Checking for new files processed into WOUDC
+### Overview
+
+This use case covers those who poll WOUDC at given intervals for data updates as part of their downstream processing workflows.  The idea here is process new files periodically (i.e. weekly).
+
+### Example URLs
+
+See all new files in the index since 2018-01-29
+
+http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=filelist&filter=<Filter><PropertyIsGreaterThanOrEqualTo><PropertyName>processed_datetime</PropertyName><Literal>2018-01-29</Literal></PropertyIsGreaterThanOrEqualTo></Filter>&
+
+This provides GML (XML) output.  If you wish, you can add 'outputformat=CSV', or 'outputformat=GeoJSON' to get CSV/GeoJSON formats instead.
+
+
 ## Filter Stations and Visualize on http://geojson.io
 ### Overview
 Use WOUDC Web Services to download a station list in GeoJSON format using temporal filters and load the result in http://geojson.io.  This will allow a user to visualize stations reporting within a specified timeframe on a map.
