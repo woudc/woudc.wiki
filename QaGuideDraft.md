@@ -1,7 +1,7 @@
 # World Ozone and Ultraviolet Radiation Data Centre (WOUDC) #
 ## Quality Assessment Guide ##
 
-# NOTE: this wiki page is a draft and not authoritative or normative.  Authoritative / normative WOUDC documentation can be found on http://woudc.org/
+# NOTE: this wiki page is a draft and not authoritative or normative.  Authoritative / normative WOUDC documentation can be found on https://woudc.org/
 
 ### Table of Contents ###
 [1   Introduction](#1---introduction)

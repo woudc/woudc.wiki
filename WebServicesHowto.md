@@ -2,7 +2,7 @@
 
 ## Overview
 
-WOUDC [Web Services](http://woudc.org/about/data-access.php#web-services) provide machine access to observations via WFS, WMS, CSW and WPS.  These services can be accessed via HTTP.  All WOUDC Web Services are [CORS](http://enable-cors.org/index.html) enabled.
+WOUDC [Web Services](https://woudc.org/about/data-access.php#web-services) provide machine access to observations via WFS, WMS, CSW and WPS.  These services can be accessed via HTTP.  All WOUDC Web Services are [CORS](http://enable-cors.org/index.html) enabled.
 
 ## Data Download
 
@@ -14,7 +14,7 @@ WOUDC Processing Services are realized via the WOUDC Web Processing Service, whi
 
 ### Process Discovery
 
-To discover WOUDC's process offerings, invoke http://geo.woudc.org/wps?service=WPS&version=1.0.0&request=GetCapabilities. Each `//wps:Process` element represents an advertised process available for use.
+To discover WOUDC's process offerings, invoke https://geo.woudc.org/wps?service=WPS&version=1.0.0&request=GetCapabilities. Each `//wps:Process` element represents an advertised process available for use.
 
 ### Process Execution
 
@@ -25,18 +25,18 @@ There are numerous ways to make this type of request, but here are a few:
 Python
 ```python
 import requests
-requests.post('http://geo.woudc.org/wps', data=open('/path/to/request.xml').read()).text
+requests.post('https://geo.woudc.org/wps', data=open('/path/to/request.xml').read()).text
 ```
 Command line tools:
 ```bash
 # curl
-curl -X POST -d @/path/to/request.xml http://geo.woudc.org/wps
+curl -X POST -d @/path/to/request.xml https://geo.woudc.org/wps
 
 # lwp-request
-cat /path/to/request.xml | POST http://geo.woudc.org/wps
+cat /path/to/request.xml | POST https://geo.woudc.org/wps
 
 # wget
-wget http://geo.woudc.org/wps --post-file=/path/to/request.xml
+wget https://geo.woudc.org/wps --post-file=/path/to/request.xml
 ```
 ## Transformation Services
 
@@ -74,7 +74,7 @@ Notes:
 - Save the following file to disk as `foo.xml`
 - replace `$RAW_SHADOZ` with an actual SHADOZ file (open Extended CSV file in a text editor, select all, copy/paste)
 - run the command as per one of the HTTP POST/XML examples, e.g.
- - `wget http://geo.woudc.org/wps --post-file=/path/to/request.xml`
+ - `wget https://geo.woudc.org/wps --post-file=/path/to/request.xml`
 - the response is an XML document with the results of the Process, in this case the SHADOZ data converted to Extended CSV
 - TODO: describe outputs on WOUDC website
 
@@ -111,7 +111,7 @@ Notes:
 - Save the following file to disk as `foo.xml`
 - replace `$RAW_EXTCSV` with an actual ExtendedCSV file (open Extended CSV file in a text editor, select all, copy/paste)
 - run the command as per one of the HTTP POST/XML examples, e.g.
- - `wget http://geo.woudc.org/wps --post-file=/path/to/request.xml`
+ - `wget https://geo.woudc.org/wps --post-file=/path/to/request.xml`
 - the response is an XML document with the results of the Process
 - TODO: describe outputs on WOUDC website
 
@@ -125,7 +125,7 @@ This use case covers those who poll WOUDC at given intervals for data updates as
 
 See all new files in the index since 2018-01-29
 
-`http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=filelist&filter=<Filter><PropertyIsGreaterThanOrEqualTo><PropertyName>processed_datetime</PropertyName><Literal>2018-01-29</Literal></PropertyIsGreaterThanOrEqualTo></Filter>`
+`https://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=filelist&filter=<Filter><PropertyIsGreaterThanOrEqualTo><PropertyName>processed_datetime</PropertyName><Literal>2018-01-29</Literal></PropertyIsGreaterThanOrEqualTo></Filter>`
 
 This provides GML (XML) output.  If you wish, you can add 'outputformat=CSV', or 'outputformat=GeoJSON' to get CSV/GeoJSON formats instead.
 
@@ -135,27 +135,27 @@ This provides GML (XML) output.  If you wish, you can add 'outputformat=CSV', or
 Use WOUDC Web Services to download a station list in GeoJSON format using temporal filters and load the result in http://geojson.io.  This will allow a user to visualize stations reporting within a specified timeframe on a map.
 ### Example URLs
 
-`http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>YYYY-MM-DD HH:MM:SS</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>YYYY-MM-DD HH:MM:SS</Literal></PropertyIsLessThanOrEqualTo></And></Filter>`
+`https://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>YYYY-MM-DD HH:MM:SS</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>YYYY-MM-DD HH:MM:SS</Literal></PropertyIsLessThanOrEqualTo></And></Filter>`
 
 ..where 'YYYY-MM-DD HH:MM:SS' are the "date from" and "date to" respectively.  You can also download CSV, KML, or GIS formats using WOUDC Web Services.
 
 Example querying for stations reporting between 2000 and 2011 in various formats:
 
-GML (XML) `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&`
+GML (XML) `https://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&`
 
-CSV: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=CSV`
+CSV: `https://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=CSV`
 
-NetCDF: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=NetCDF`
+NetCDF: `https://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=NetCDF`
 
-GeoJSON: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=GeoJSON`
+GeoJSON: `https://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=GeoJSON`
 
-KML: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=OGRKML`
+KML: `https://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>2000-01-01 00:00:00</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>2011-01-01 00:00:00</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=OGRKML`
 
 
 ### Steps:
 
 1. determine a start date and end date to support a temporal filter (format `YYYY-MM-DD HH:MM:SS`)
-1. run a WFS query with a temporal filter: `http://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>$DATE_FROM</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>$DATE_TO</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=GeoJSON`
+1. run a WFS query with a temporal filter: `https://geo.woudc.org/ows?service=WFS&version=1.1.0&request=GetFeature&typename=stations&filter=<Filter><And><PropertyIsGreaterThanOrEqualTo><PropertyName>date_from</PropertyName><Literal>$DATE_FROM</Literal></PropertyIsGreaterThanOrEqualTo><PropertyIsLessThanOrEqualTo><PropertyName>date_to</PropertyName><Literal>$DATE_TO</Literal></PropertyIsLessThanOrEqualTo></And></Filter>&outputformat=GeoJSON`
 1. download the result (`result.json`) as a file on your desktop
 1. open a web browser and visit http://geojson.io
 1. using the `File/Open` menu, navigate to the downloaded file

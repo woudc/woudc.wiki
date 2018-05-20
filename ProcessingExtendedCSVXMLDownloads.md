@@ -1,6 +1,6 @@
 # Processing Extended CSV XML Downloads
 
-When using the WOUDC [Data Search / Download](http://woudc.org/data/explore.php) interface, The `ExtendedCSV` download option will provide a zip file with a single XML document consisting of 1..n XML elements representative of each Extended CSV file.
+When using the WOUDC [Data Search / Download](https://woudc.org/data/explore.php) interface, The `ExtendedCSV` download option will provide a zip file with a single XML document consisting of 1..n XML elements representative of each Extended CSV file.
 
 Below are examples of processing the XML to access the Extended CSV payload:
 
@@ -15,7 +15,7 @@ if len(sys.argv) < 2:
 
 exml = etree.parse(sys.argv[1])
 
-for ecsv in exml.findall('.//{http://woudc.org/woudc}extended_csv'):
+for ecsv in exml.findall('.//{https://woudc.org/woudc}extended_csv'):
     ecsv_string = ecsv.text
     # process Extended CSV
 ```

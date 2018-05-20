@@ -1,6 +1,6 @@
 **Data Search / Download - How to Use**
 
-Observation data are made available via the [data search / download page](http://woudc.org/data/explore.php), which provides a variety of interactive data search and download options.  Data may be selected by type, station, date range and world map location.  Selected data may then be downloaded in several different formats for use offline.
+Observation data are made available via the [data search / download page](https://woudc.org/data/explore.php), which provides a variety of interactive data search and download options.  Data may be selected by type, station, date range and world map location.  Selected data may then be downloaded in several different formats for use offline.
  
 Data may be downloaded as individual files as submitted to WOUDC where each file is a record of measurements at a particular station and time period.  Multiple file or Bulk data1 access is also available, where all files found as a result of a search can be downloaded at once.  Selections of multiple files can be made by Observation Period (temporal) as well as Location (spatial). The files will be packaged in a .zip format file.
  Note (1): Please note that dataset specific limits are put on bulk data download to maintain quality of service. For larger amounts of bulk data download, please contact us.

@@ -10,26 +10,26 @@
 
 The WOUDC archive is made available via Web Accessible Folder (WAF).  WAF provides a web-based access mechanism to download raw files using your web browser or tools.
 
-The entire archive of contributed data files in Extended CSV format is made available at http://woudc.org/archive for users to browse, download or integrate into their workflows.
+The entire archive of contributed data files in Extended CSV format is made available at https://woudc.org/archive for users to browse, download or integrate into their workflows.
 
 ## Data Policy
 
-All data and metadata are subject to the [WOUDC data policy](http://woudc.org/about/data-policy.php).
+All data and metadata are subject to the [WOUDC data policy](https://woudc.org/about/data-policy.php).
 
 ## Using wget
-Below are examples of working with the WAF using [wget](https://www.gnu.org/software/wget/):
+Below are examples of working with the WAF using [wget](https//www.gnu.org/software/wget/):
 
 ```bash
 # download entire archive
-wget --timestamping --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/
+wget --timestamping --recursive --no-parent --reject "index.html*" https://woudc.org/archive/Archive-NewFormat/
 # download only Lidar data
-wget --timestamping --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/Lidar_1.0_1/
+wget --timestamping --recursive --no-parent --reject "index.html*" https://woudc.org/archive/Archive-NewFormat/Lidar_1.0_1/
 # download all OzoneSonde data from a specific station
-wget --timestamping --recursive --no-parent --reject "index.html*" http://woudc.org/archive/Archive-NewFormat/OzoneSonde_1.0_1/shp440/
+wget --timestamping --recursive --no-parent --reject "index.html*" https://woudc.org/archive/Archive-NewFormat/OzoneSonde_1.0_1/shp440/
 # mirroring mode
-wget --timestamping --recursive --no-parent --reject "index.html*" --mirror http://woudc.org/archive/Archive-NewFormat
+wget --timestamping --recursive --no-parent --reject "index.html*" --mirror https://woudc.org/archive/Archive-NewFormat
 # mirroring mode, strip root directory (prevent woudc.org directory creation)
-wget --timestamping --recursive --no-parent --reject "index.html*" --mirror -nH http://woudc.org/archive/Archive-NewFormat
+wget --timestamping --recursive --no-parent --reject "index.html*" --mirror -nH https://woudc.org/archive/Archive-NewFormat
 ```
 
 ### Troubleshooting
@@ -48,7 +48,7 @@ Below are examples of working with the WAF using [HTTrack](http://www.httrack.co
 - enter/update where the WAF will be copied to on your local computer (`Base path`, default is `C:\My Web Sites`)
 - click `Next`
 - For initial mirroring, under `Action`, choose `Download web site(s)`
-- under `Web Addresses: (URL)`, enter `http://woudc.org/archive/Archive-NewFormat`
+- under `Web Addresses: (URL)`, enter `https://woudc.org/archive/Archive-NewFormat`
 - click `Next`
 - click `Finish`
 - WinHTTrack will begin downloading the WAF until completion
