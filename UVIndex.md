@@ -10,12 +10,12 @@ The majority of the sites employ spectral methodology and use Brewer instrument 
 
 |Instrument Type|Number of Instruments|
 |---|---|
-|Spectral||
+|**Spectral**||
 |Brewer|53|
 |Biospherical|7|
 |Bentham|53|
 |Optronics|53|
-|Broadband||
+|**Broadband**||
 |UV-Biometer|10|
 |Kipp-Zonen|1|
 |Yankee|1|
