@@ -1,8 +1,8 @@
 # Welcome to WOUDC on GitHub!
 
-The [World Ozone and Ultraviolet Radiation Data Centre (WOUDC)](https://woudc.org) is a [World Meteorological Organization (WMO)](http://wmo.int) commitment to provide a data centre of ozone and UV radiation data.
+The [World Ozone and Ultraviolet Radiation Data Centre (WOUDC)](https://woudc.org) is a [World Meteorological Organization (WMO)](https://wmo.int) commitment to provide a data centre of ozone and UV radiation data.
 
-WOUDC is one of six World Data Centres which are part of the [Global Atmosphere Watch programme](http://www.wmo.int/pages/prog/arep/gaw/gaw_home_en.html).
+WOUDC is one of six World Data Centres which are part of the [Global Atmosphere Watch programme](https://community.wmo.int/en/activity-areas/gaw).
 
 The data centre is operated by the Meteorological Service of Canada, a branch of Environment and Climate Change Canada.
 
