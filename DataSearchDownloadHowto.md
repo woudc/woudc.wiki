@@ -61,29 +61,12 @@ The OzoneSonde profile summary contains a header row and one row for each line o
 
 * UmkehrN14 (Level 2.0) - Observations - a list of umkehr 2.0 data files in chronological order. The summary contains a header row and one row for each line of results from the Search Results  window.  Each row contains location coordinates, the fields from the Search Results window and a “data block” field which contains an embedded (nested) CSV of the UmkehrN142 (C_PROFILE) values, elements ‘Date,H,L,ColumnO3Obs,ColumnO3Retr,Layer10,Layer9,Layer8,…’ etc.
 
-* Broadband - (this download type is not applicable to this data type.)
+* Broadband - (this download type is not applicable to this data type)
 
-* Multiband - (this download type is not applicable to this data type.)
+* Multiband - (this download type is not applicable to this data type)
 
-* Spectral - Profile Summary - a list of spectral data files in chronological order.
+* Spectral - Profile Summary - a list of spectral data files in chronological order)
 
-* NDACC - (this download type is not applicable to this data type.)
+* NDACC - (this download type is not applicable to this data type)
 
-<a name="packaged-file-format">Packaged Individual observation files</a>
-* 	Packaged Extended CSV files in XML wrapper: This is a standard CSV format file with the addition of comments and tags to specify metadata such as station name and location, and different tables within the file.  The data files included are the standard file type for submissions of data to WOUDC (as in 6. above,) but this format combines all of the Search results together and packages them in XML and .zip formats to produce a single file for download.   (While data can be extracted manually from the downloaded file, various XML tools exist to process XML data programmatically. [XML Processing Example](https://github.com/woudc/woudc
-/wiki/ProcessingExtendedCSVXMLDownloads) https://github.com/woudc/woudc/wiki/ProcessingExtendedCSVXMLDownloads )
-* 	Data file URLs: a CSV file containing URL references to each of the selected files. This file format does not contain the data itself, but instead contains a list (URL references) of Extended CSV files which contain the actual data.
-
-<a name="geospatial-formats">Geospatial Formats</a>
-<a name="geospatial-esri"></a>
-* 	[ESRI Shapefile](http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf)
-<a name="geospatial-netcdf"></a>
-* 	[NetCDF](http://www.unidata.ucar.edu/software/netcdf/)
-<a name="geospatial-geojson"></a>
-* 	[GeoJSON](http://geojson.org)
-<a name="geospatial-gml23"></a>
-* 	[GML2/GML3](http://www.opengeospatial.org/standards/gml)
-<a name="geospatial-kml"></a>
-*  	[KML](http://www.opengeospatial.org/standards/kml)
-<a name="geospatial-mapinfo"></a>
-* 	[MapInfo File](http://resource.mapinfo.com/static/files/document/1074660800077/interchange_file.pdf)
+* EUBREWNET - (this download type is not applicable to this data type)
