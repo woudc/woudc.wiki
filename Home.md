@@ -33,3 +33,5 @@ The data centre is operated by the Meteorological Service of Canada, a branch of
   </td>
  </tr>
 </table>
+
+<a href="https://github.com/woudc/woudc/blob/master/architecture/v2"><img alt="WOUDC C4 component diagram" src="/woudc/woudc/blob/master/architecture/v2/c4.container.png" width="800"/></a>
