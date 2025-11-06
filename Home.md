@@ -10,7 +10,7 @@ The data centre is operated by the Meteorological Service of Canada, a branch of
  <tr>
   <th>Software</th>
   <th>Howtos</th>
-  <th>Draft Documentation</th>
+  <th>Documentation</th>
  </tr>
  <tr>
   <td>
@@ -22,16 +22,13 @@ The data centre is operated by the Meteorological Service of Canada, a branch of
   </td>
   <td>
    <ul>
-    <li><a href="/woudc/woudc/wiki/DataSearchDownloadHowto">Data Search / Download Howto</a></li>
-    <li><a href="/woudc/woudc/wiki/WebServicesHowto">Working with WOUDC Web Services</a></li>
-    <li><a href="/woudc/woudc/wiki/ProcessingExtendedCSVXMLDownloads">Processing Extended CSV XML Downloads</a></li>
+    <li><a href="/woudc/woudc/tree/master/notebooks">Data access Jupyter Notebook examples</a></li>
     <li><a href="/woudc/woudc/wiki/WAFHowto">Working with the WOUDC WAF</a></li>
    </ul>
   </td>
   <td>
    <ul>
-    <li><a href="/woudc/woudc/wiki/UVIndex">UV Index</a></li>
-    <li><a href="/woudc/woudc/wiki/QAGuideDraft">Quality Assessment Guide</a></li>
+    <li><a href="https://guide.woudc.org">Contributor Guide</a></li>
    </ul>
   </td>
  </tr>
